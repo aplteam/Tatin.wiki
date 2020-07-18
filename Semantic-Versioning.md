@@ -21,6 +21,12 @@ The patch number is bumped **only** _when a change does not affect compatability
 
 A typical example is a bug fix: imagine that a particular piece of data crahses a function in the package. When you fix that problem then you may bump the patch number because nothing else has changed. A consumer of the package can be sure that everything that worked before will still work.
 
-In real life things get messy pretty quickly: imagine that the function produces a wrong result instead of crashing. Fixing that might well cause a consumer of the package a headache because she might have coded in a way that actually relied on the bug.
+In real life things get messy pretty quickly: imagine that the function produces a wrong result instead of crashing. Fixing could cause a consumer of the package a headache in case she coded in a way that makes her application now _relying_ on the bug.
 
-That's a problem Semantic Versioning cannot help you with. It all dependes on the details...
+If the bug is of the kind consumers are likely to rely ion then you should actually bump the Major number than the Patch number
+
+### The Minor Number
+
+In case you just add functionality to a package bump the minor number. 
+
+That means that compatability should be guaranteed: anything else works exactly as before. A consumer should be confident when updating the package that nothing will break.
