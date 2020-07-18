@@ -23,10 +23,28 @@ A typical example is a bug fix: imagine that a particular piece of data crahses 
 
 In real life things get messy pretty quickly: imagine that the function produces a wrong result instead of crashing. Fixing could cause a consumer of the package a headache in case she coded in a way that makes her application now _relying_ on the bug.
 
-If the bug is of the kind consumers are likely to rely ion then you should actually bump the Major number than the Patch number
+If the bug is of the kind consumers are likely to rely on then you should actually bump the Major number than the Patch number - see there.
 
 ### The Minor Number
 
 In case you just add functionality to a package bump the minor number. 
 
-That means that compatability should be guaranteed: anything else works exactly as before. A consumer should be confident when updating the package that nothing will break.
+That means that compatability should still be guaranteed: anything else works exactly as before. A consumer should be confident when updating the package that nothing will break. She just may take advantage of, say, a function  added to th API.
+
+### The Major Number
+
+When you change the API not by just adding stuff but by deleting stuff, or changing the parameters that an API function requires, then the package is incompatible with earlier versions. That requires you to bump the Major number.
+
+Note that from a general point of view these two packages:
+
+```
+aplteam-foo-1.0.0
+aplteam-GOO-1.0.0
+```
+
+have as much in common as
+
+```
+aplteam-foo-1.0.0
+aplteam-foo-2.0.0
+```
