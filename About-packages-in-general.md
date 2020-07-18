@@ -10,7 +10,7 @@ Note also that it does not make too much sense to publish a package that consist
 
 A package may come with all sorts of assets (CSS files, BAT files, icons, images, config files, documentation, DLLs...) which can be accessed via a folder that is defined in the package configuration file.
 
-For details refer to the page `Package configuration`
+For details refer to the page [`Package configuration`](Package_configuration.md)
 
 ## Why do we need packages?
 
