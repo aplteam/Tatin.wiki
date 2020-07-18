@@ -49,8 +49,11 @@ aplteam-foo-1.0.0
 aplteam-foo-2.0.0
 ```
 
+In other words: they are different packages.
+
+
 ## Why Semantic versioning
 
-Before the introduction of the rules of Semantic Versioning everybody assigned version numbers to their liking. Updating to a new version number always carried a significant risk that things would break.
+Before the introduction of the rules of Semantic Versioning everybody assigned version numbers to their liking. Updating to a new version always carried a significant risk that things would break.
 
-With the rules of Semantic Versioning in place if everybody involved acts accordingly and sensibly, updating should be save. Of course people make mistakes, so there is still a chance that a new version will breakd things anyway, but the chances are now much better then before the introduction of Semantic Versioning.
+With the rules of Semantic Versioning in place if everybody involved acts accordingly and sensibly, updating should be safe. Of course people make mistakes, so there is still a chance that a new version will breakd things anyway, but the chances are now much better then before the introduction of Semantic Versioning.
