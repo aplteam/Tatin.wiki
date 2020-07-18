@@ -12,13 +12,17 @@ The public API is (after installation) available via `⎕SE.Tatin`. (Technically
 
    Therefore, if you have not done this yet, carry out these steps.
 
-2. The second step is to make sure that Titan is automatically loaded into `⎕SE` once an instance of Dyalog is started.
+2. The nextstep is to make sure that Titan is automatically loaded into `⎕SE` once an instance of Dyalog is started.
 
-   For this it's best to use a mechanism that was introduced with Dyalog 16.0: At start-up time the interpreter checks whether there is a script file by the name `setup.dyalog` available in the `MyUCMDs/` folder. If that is the case, it checks whether there is a function  `Setup` defined in that script. If that is the case the function is executed.
+   For this it's best to use a mechanism that was introduced with Dyalog 16.0: At start-up time the interpreter checks whether there is a script file by the name `setup.dyalog` available in the `MyUCMDs/` folder. If that is the case, it checks whether there is a function  `Setup` defined in that script. If that is the case the function is executed, and a right argument (a text vector "init") is provided.
 
    The MyUCMDs/ folder is created by the Dyalog APL installer. Where to find it depends on your operating system:
 
    * Under Windows check it is (2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'
    * Otherwise it is ~/MyUCMDs/
 
-You can use that mechanism for 
+You can use that mechanism for setting up your environment in any way you like. In our case we want to make sure that Tatin is loaded into `⎕SE`.
+
+Note that the client release comes with a file `Setup.dyalog.RemoveMe`. If you don't have a file `Setup.dyalog` in the `MyUCMDs/` folder yet you can just rename it. If you already use the mechanism you will already have such a file. In that case copy the required code into your own `Setup.dyalog`.
+
+Note that the script also defines three helper functions: copy them over as well.
