@@ -1,6 +1,6 @@
-## Usage and installation
+**Usage and installation**
 
-### Client
+Client
 
 * [User Commands](Tatin-user-commands)
 * [API](Tatin-API)
