@@ -29,6 +29,8 @@ For more details regarding a particular command, say `Pack`, enter:
 
 Any newly started instance of Dyalog 18.0 or later comes now with the Tatin user commands.
 
+As a side effect the Tatin API is now available via `⎕SE.Tatin`.
+
 Note that putting user command related stuff into this folder means that all versions of Dyalog APL installed on your machine will "see" them, but of course this can be considered and advantage or a disadvantage. Tatin requires version 18.0 or better, but the command will be listed in 17.1 and earlier versions as well.
 
 ## Examples
