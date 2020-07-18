@@ -8,8 +8,17 @@ The public API is (after installation) available via `⎕SE.Tatin`. (Technically
 
 ## Installation
 
-1. The first step is to get the latest release of the tatin client into the `MyUCMDs/` folder. That bit is identical to the steps mentioned under "Installation" under [Tatin user commands](Tatin-user-commands).
+1. The first step is to get the latest release of the Tatin client into the `MyUCMDs/` folder. That bit is identical to the steps mentioned under "Installation" under [Tatin user commands](Tatin-user-commands).
 
    Therefore, if you have not done this yet, carry out these steps.
 
 2. The second step is to make sure that Titan is automatically loaded into `⎕SE` once an instance of Dyalog is started.
+
+   For this it's best to use a mechanism that was introduced with Dyalog 16.0: At start-up time the interpreter checks whether there is a script file by the name `setup.dyalog` available in the `MyUCMDs/` folder. If that is the case, it checks whether there is a function  `Setup` defined in that script. If that is the case the function is executed.
+
+   The MyUCMDs/ folder is created by the Dyalog APL installer. Where to find it depends on your operating system:
+
+   * Under Windows check it is (2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'
+   * Otherwise it is ~/MyUCMDs/
+
+You can use that mechanism for 
