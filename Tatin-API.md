@@ -18,8 +18,8 @@ The public API is (after installation) available via `⎕SE.Tatin`. (Technically
 
    The MyUCMDs/ folder is created by the Dyalog APL installer. Where to find it depends on your operating system:
 
-   * Under Windows check it is (2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'
-   * Otherwise it is ~/MyUCMDs/
+   * Under Windows check it is `(2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'`
+   * Otherwise it is `$HOME/MyUCMDs/`
 
 You can use that mechanism for setting up your environment in any way you like. In our case we want to make sure that Tatin is loaded into `⎕SE`.
 
