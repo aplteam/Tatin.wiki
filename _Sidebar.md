@@ -2,11 +2,9 @@
 
 Client
 
-* [User Commands](Tatin-user-commands)
-* [API](Tatin-API)
-
-Server
-
+* [Tatin User Commands](Tatin-User-Commands)
+* [Tatin API](Tatin-API)
+* [The Tatin Server](The-Tatin-Server)
 
 **General information**
 
