@@ -8,4 +8,8 @@ The public API is (after installation) available via `⎕SE.Tatin`. (Technically
 
 ## Installation
 
-1. The first step is to get the lates release of the tatin client into the `MyUCMDs/` folder. See the [
+1. The first step is to get the latest release of the tatin client into the `MyUCMDs/` folder. That bit is identical to the steps mentioned under "Installation" under [Tatin user commands](Tatin-user-commands).
+
+   Therefore, if you have not done this yet, carry out these steps.
+
+2. The second step is to make sure that Titan is automatically loaded into `⎕SE` once an instance of Dyalog is started.
