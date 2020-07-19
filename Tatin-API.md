@@ -18,7 +18,7 @@ For this it's best to use a mechanism that was introduced with Dyalog 16.0: At s
 
 The MyUCMDs/ folder is created by the Dyalog APL installer. Where to find it depends on your operating system:
 
-* Under Windows check it is `(2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'`
+* Under Windows it is `(2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'`
 
 * Otherwise it is `$HOME/MyUCMDs/`
 
