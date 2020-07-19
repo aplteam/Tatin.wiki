@@ -27,7 +27,7 @@ For more details regarding a particular command, say `Pack`, enter:
    * Under Windows it is `(2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'`
    * Otherwise it is `$home/MyUCMDs/`
 
-Any newly started instance of Dyalog 18.0 or later comes now with the Tatin user commands.
+Any newly started instance of Dyalog 18.0 or later now comes with the Tatin user commands.
 
 As a side effect the Tatin API is now available via `⎕SE.Tatin`.
 
