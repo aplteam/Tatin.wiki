@@ -24,7 +24,7 @@ For more details regarding a particular command, say `Pack`, enter:
 
    The `MyUCMDs/` folder is created by the Dyalog APL installer. Where to find it depends on your operating system:
 
-   * Under Windows check it is `(2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'`
+   * Under Windows it is `(2 ⎕nq # 'GetEnvironment' 'USERPROFILE'),'\Documents\MyUCMDs\'`
    * Otherwise it is `$home/MyUCMDs/`
 
 Any newly started instance of Dyalog 18.0 or later comes now with the Tatin user commands.
