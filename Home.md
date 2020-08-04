@@ -8,12 +8,12 @@ It also gives you all the information you need to...
 
   `]tatin.version`
 
-* use Tatin programmatically via it API, for example by executing
+* use Tatin programmatically via its API, for example by executing:
 
   `⎕SE.Tatin.Version`
 
 * Install and run a Tatin server for managing packages under Windows, Linux or Mac OS
 
   * Under Windows a Tatin Server should run as a Windows Service
-  * Under Linux you can use a Docker
+  * Under Linux you can use a Docker Container
 
