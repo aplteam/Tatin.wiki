@@ -2,8 +2,10 @@
 
 Notes:
 
-* With version 19.0 the Tatin client will be part of a standard installation.
+* With version 19.0 the Tatin client will be part of a standard installation of Dyalog.
 * Installing and updating the Tatin client will be the same for the time being.
+
+Instructions:
 
 1. Download the latest release of the Tatin client from https://github.com/aplteam/Tatin/releases
 
