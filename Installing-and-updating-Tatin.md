@@ -20,7 +20,7 @@ Any newly started instance of Dyalog 18.0 or later will now come with the Tatin 
 
 As a side effect of executing any of the Tatin user commands the Tatin API will become available via `⎕SE.Tatin`.
 
-Putting Tatin into this folder has the benefit that it will be available in all versions of Dyalog APL installed on your machine. It has the drawback that this is a user-specific folder.
+Putting Tatin into this folder has the benefit that it will be available in all suitable versions of Dyalog APL installed on your machine. It has the drawback that this is a user-specific folder.
 
 Tatin requires version 18.0 Unicode or better, therefore the `]TATIN` user commands won't be listed in either earlier versions of Dyalog or in the Classic version.
 
