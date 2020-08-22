@@ -7,5 +7,4 @@
 
 * [About packages in general](About-Packages-in-general)
 * [Package configuration](Package-Configuration)
-* [How a package is established](How-a-package-is-established)
 * [Semantic Versioning](Semantic-Versioning)
