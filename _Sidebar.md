@@ -3,7 +3,6 @@
 * [Installing and updating Tatin](Installing-and-updating-Tatin)
 * [Tatin User Commands](Tatin-User-Commands)
 * [Tatin API](Tatin-API)
-* [The Tatin Server](The-Tatin-Server)
 
 **General information**
 
